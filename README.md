@@ -46,6 +46,8 @@ I enjoy understanding how software works internally, improving existing systems,
 ```text
 [●] C++ & systems programming
 [●] Rust
+[●] PRIME CRAFT — Android video editor
+[●] Kotlin & Jetpack Compose
 [●] Windows tooling
 [●] Emulator customization
 [●] Discord automation & security
