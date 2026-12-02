@@ -1,7 +1,11 @@
 <h1 align="center">PRIMEx</h1>
 
 <p align="center">
-  <strong>Software Developer • Systems Builder • Emulator Modding • Discord Automation</strong>
+  <strong>Software Developer • Android & Desktop Apps • Systems Builder • Emulator Modding • Discord Automation</strong>
+</p>
+
+<p align="center">
+  <sub>India · Working worldwide</sub>
 </p>
 
 <p align="center">
@@ -53,6 +57,19 @@ I enjoy understanding how software works internally, improving existing systems,
 ---
 
 ## Featured Projects
+
+### PRIME CRAFT
+
+An open-source Android video editor with a multi-track timeline, filters, effects, transitions, captions and export tools. Built with a Rust media engine and Kotlin / Jetpack Compose. Maintained by PRIMEx and based on the CapCraft / Concat project.
+
+<p>
+  <a href="https://github.com/saksham123107-pixel/PRIME-CRAFT">
+    <img src="https://img.shields.io/badge/Repository-PRIME%20CRAFT-1F6FEB?style=for-the-badge&logo=github&logoColor=white" alt="PRIME CRAFT repository"/>
+  </a>
+  <a href="https://github.com/saksham123107-pixel/PRIME-CRAFT/releases">
+    <img src="https://img.shields.io/badge/Releases-Download-2DD4BF?style=for-the-badge&logo=android&logoColor=white" alt="PRIME CRAFT releases"/>
+  </a>
+</p>
 
 ### PRIME SKILLS
 
